@@ -5,21 +5,21 @@
 class Erdlens < Formula
   desc "Interactive, git-friendly ER diagrams for relational databases."
   homepage "https://github.com/erdlens/erdlens"
-  version "0.3.1"
+  version "0.1.8"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/erdlens/erdlens/releases/download/v0.3.1/erdlens_0.3.1_darwin_amd64.tar.gz"
-      sha256 "6ea1c7f411e07ab9ad0abd22c213591dd71112ef1ec9d6f0ed8e867a31aee335"
+      url "https://github.com/erdlens/erdlens/releases/download/v0.1.8/erdlens_0.1.8_darwin_amd64.tar.gz"
+      sha256 "f648e90cc3c233b3a4c54597efd7769373b541134207a3d3be8d6311fd875df2"
 
       define_method(:install) do
         bin.install "erdlens"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/erdlens/erdlens/releases/download/v0.3.1/erdlens_0.3.1_darwin_arm64.tar.gz"
-      sha256 "14afd62f0beeb6d9381d6e666f5c3937b7621d3387c60f231a9e446c7cc5b1e5"
+      url "https://github.com/erdlens/erdlens/releases/download/v0.1.8/erdlens_0.1.8_darwin_arm64.tar.gz"
+      sha256 "25fb846fd68f4e75b2aa2d0cc878014aa04911e82826e217dce9ad4bf09bee48"
 
       define_method(:install) do
         bin.install "erdlens"
@@ -29,15 +29,15 @@ class Erdlens < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/erdlens/erdlens/releases/download/v0.3.1/erdlens_0.3.1_linux_amd64.tar.gz"
-      sha256 "b5e4ed844f516bed1c8d9f1719a6004b66ee5aae5914225f5111d7b22eca252f"
+      url "https://github.com/erdlens/erdlens/releases/download/v0.1.8/erdlens_0.1.8_linux_amd64.tar.gz"
+      sha256 "e8a2a8d516b3ab8a74acc0acf3f1807191e6e446195c32f1aa0f81c0dbf495b2"
       define_method(:install) do
         bin.install "erdlens"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/erdlens/erdlens/releases/download/v0.3.1/erdlens_0.3.1_linux_arm64.tar.gz"
-      sha256 "cc099ea9b411cc0cd6b1c5f4dca076e135e5a4693dc084876aaec696a6f0026b"
+      url "https://github.com/erdlens/erdlens/releases/download/v0.1.8/erdlens_0.1.8_linux_arm64.tar.gz"
+      sha256 "b0e5e9abd8b83a1774ffbe4b12452cf352a452ce14ef375738fb11ef63a464a5"
       define_method(:install) do
         bin.install "erdlens"
       end
